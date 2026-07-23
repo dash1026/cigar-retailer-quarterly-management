@@ -1,0 +1,17 @@
+.env
+**/__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+node_modules/
+dist/
+data/uploads/*
+data/exports/*
+data/temp/*
+data/backups/*
+!data/uploads/.gitkeep
+!data/exports/.gitkeep
+!data/temp/.gitkeep
+!data/backups/.gitkeep

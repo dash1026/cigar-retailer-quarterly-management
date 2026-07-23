@@ -1,0 +1,3 @@
+<template><div class="page"><el-form label-width="100px" style="max-width:520px"><el-form-item label="旧密码"><el-input v-model="oldPassword" type="password" show-password/></el-form-item><el-form-item label="新密码"><el-input v-model="newPassword" type="password" show-password/></el-form-item><el-button type="primary" @click="submit">修改密码</el-button></el-form></div></template>
+<script setup lang="ts">import { ref } from 'vue';import { http } from '../api/http';const oldPassword=ref('');const newPassword=ref('');async function submit(){await http.post('/auth/change-password',{old_password:oldPassword.value,new_password:newPassword.value})}</script>
+
